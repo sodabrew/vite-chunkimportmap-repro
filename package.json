@@ -1,0 +1,14 @@
+{
+  "name": "vite-chunkimportmap-stale-hash-repro",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "verify": "node verify.mjs",
+    "repro": "vite build && node verify.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.1.4"
+  }
+}
